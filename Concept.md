@@ -34,7 +34,7 @@ Bij al deze sites en apps kan ik veel inspiratie halen als het gaat om mijn geko
 * Wanneer ik opzoek ga naar een match, wil ik graag kunnen filteren op leeftijd, zodat ik straks niet met een creep zit te eten die veelste oud is. 
 * Nadat ik gematched ben, wil ik graag kunnen praten met die gene, zodat we kunnen afspreken wanneer en hoelaat.
 
-# Requirments
+# requirements
 > Must haves:
 * > De gebruiker moet een account kunnen aanmaken
 * > De gebruiker moet zijn profiel kunnen inzien, zodat hij het kan beheren en dingen kan wijzigen
