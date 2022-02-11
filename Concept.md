@@ -24,9 +24,12 @@ Bij al deze sites en apps kan ik veel inspiratie halen als het gaat om mijn geko
 * > De gebruiker moet zijn profiel kunnen inzien, zodat hij het kan beheren en dingen kan wijzigen
 * > De gebruiker moet kunnnen invullen wat die lekker vind
 * > De gebruiker moet kunnen aangeven wat zijn budget is
-* > De gebruiker moet kunnen aangeven in welke regio hij/zij wilt eten
 * > De gebruiker moet een match kunnen afwijzen of blokkeren
 * > De gebruiker moet de mogelijkheid kunnen krijgen om te kunnen praten met die gene waarmee die is gematched
 
 > Should have:
+* > De gebruiker moet kunnen aangeven in welke regio hij/zij wilt eten
+* > De gebruiker moet kunnen praten met die gene, om te kijken of het echt matched
 
+> Could haves:
+* > De gebruiker moet zijn voorkeuren kunnen wijzigen
