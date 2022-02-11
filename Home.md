@@ -1,2 +1,2 @@
-Welcome to the Blok-Tech_klas-tech2 wiki!
-test page
+In deze Wiki vind je alle documentatie die ik heb bijgehouden voor het maken van mijn matching-app.
+
