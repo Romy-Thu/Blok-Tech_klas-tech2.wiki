@@ -1,4 +1,4 @@
-**Feature:** : De feature waar ik me op wil focusen binnen dit concept is het kunnen filteren. Ik wil een matching app maken die zich focust op het maken van foodbuddy matches. Voor wanneer jij niemand heb om mee te eten of zin hebt in gezelligheid. Maar ook om nieuwe mensen te leren kennen, die toevallig de zelfde smaak hebben als jij.
+# **Feature:** # : De feature waar ik me op wil focusen binnen dit concept is het kunnen filteren. Ik wil een matching app maken die zich focust op het maken van foodbuddy matches. Voor wanneer jij niemand heb om mee te eten of zin hebt in gezelligheid. Maar ook om nieuwe mensen te leren kennen, die toevallig de zelfde smaak hebben als jij.
 
 DMV de filter kan je aangeven wat je budget is of waar je zinin hebt. En in welke regio je bijvoorbeeld wilt gaan eten. 
 
