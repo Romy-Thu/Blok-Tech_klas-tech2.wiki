@@ -1,2 +1,7 @@
-In deze Wiki vind je alle documentatie die ik heb bijgehouden voor het maken van mijn matching-app.
+# Welkom bij mijn blokTech wiki!
+***
+
+Door: Romy-thu Zwijnenburg(500859293)
+
+
 
