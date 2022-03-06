@@ -1,5 +1,9 @@
-# Opdracht
-Schrijf zo veel mogelijk concept ideeën dat je hebt voor de feature dat je wilt maken. (Wie is de doelgroep? Wat wordt de look en feel? Wat zijn de main user interactions?)
+# De opdracht:
+Binnen dit blok is het de bedoeling om de eerste 4 weken individueel een feature uit te werken voor een matching applicatie.
+
+Hierbij zullen we een concept bedenken en daaruit een feature kiezen. Vervolgens ga je deze uitwerken binnen de vakken Project Tech, Backend en Frontend. De laatste weken van dit blok wordt je in groepjes gezet om een gehele site uit te werken voor een matching applicatie. Dus dat je niet meer 1 feature hebt maar een geheel product.
+
+Binnen dit blok zullen we aan de slag gaan met de terminal en github. We zullen de feature uiteindelijk maken met HTML, CSS, JavaScript en Node.js.
 
 # Mijn ideeën:
 1. Foodbuddy's -> Who doesn't love food? if u dont then u crazy. Het idee hiervan is het vinden van een persoon die gezellig met jou komt eten (brunch,lunch or diner) zo hoef je niet alleen te eten.
