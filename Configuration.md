@@ -1,5 +1,6 @@
 # Git strategy
 **Opdracht:**
+
 Implementeer je git strategy. Hoe ga je commit berichten schrijven? Ga je branches maken? Ga je gebruik maken van issues? Kijk gewoon hoe je het het leukst vindt om git op de terminal te gebruiken.
 
 Ik wil dat mijn git strategy vooral eenvoudig en makkelijk te gebruiken wordt. Hierbij wil ik duidelijke commit messages schrijven. Zo zal ik benoemen wat er gewijzigd of toegevoegd wordt en voor welk vak het het huiswerk is. Dit is dan ook makkelijk te begrijpen voor een buitenstaander of toekomstige teamgenoten. Voorbeelden hiervan zijn:
