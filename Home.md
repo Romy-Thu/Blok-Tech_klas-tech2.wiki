@@ -1,8 +1,5 @@
 # Welkom bij mijn blokTech wiki!
-***
-
 Door: Romy-thu Zwijnenburg(500859293)
-
 ***
 
 # Wat ga je hier vinden
@@ -10,7 +7,6 @@ In deze Wiki vind je alle documentatie die ik heb bijgehouden voor het maken van
 
 ***
 # Concept en Feature
-Het concept wat ik heb bedacht is dieren uit het asiel koppelen aan toekomstige baasjes. Hierbij wil ik me focussen op het kunnen filteren van matches. Dus wanneer je als gebruiker een account aan maakt geef je aan waar je naar op zoek bent. In dit voorbeeld nemen we even aan dat dit een hond. Bij je potentiële matches krijg je dan alleen maar honden te zien.
-
+Het concept wat ik heb bedacht is het koppelen van mensen, die een foodbuddy zoeken. Hierbij wil ik me focussen op het filteren van verschillende onderwerpen zoals, budget, plek, geslacht & intresses etc. Dus wanner je als gebruiker een account maakt kan jij aangeven wat je intresses zijn en vul jij in wat bijv je budget is.
 
 
