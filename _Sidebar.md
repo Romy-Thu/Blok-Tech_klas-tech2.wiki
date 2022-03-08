@@ -1,17 +1,19 @@
 ## Concept
 * [Debrief](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Concept#debriefing)
-* [Ideeën en Concepten](https://github.com/ArisRosbach/blokTech/wiki/Idee%C3%ABn-en-Concepten)
-* [Job Stories & Requirement list](https://github.com/ArisRosbach/blokTech/wiki/Job-Stories-&-Requirement-list)
-* [Feature & Onderzoek](https://github.com/ArisRosbach/blokTech/wiki/Feature-&-onderzoek)
-* [Wireframes](https://github.com/ArisRosbach/blokTech/wiki/Wireframes)
+* [Ideeën en Concepten](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Mijn-idee%C3%ABn-&-Concepten)
+* [Job Stories & Requirement list](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Job-&-Requirments)
+* [Feature & Onderzoek](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Feature-&-Onderzoek)
+* [Wireframes](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Wireframes)
+* [Design & Styling]()
 
 ## Configuration
-* [README & LICENSE](https://github.com/ArisRosbach/blokTech/wiki/README-&-LICENSE-onderzoek)
-* [Git strategy](https://github.com/ArisRosbach/blokTech/wiki/Git-strategy)
-* [API's](https://github.com/ArisRosbach/blokTech/wiki/API's)
-* [Text Editor](https://github.com/ArisRosbach/blokTech/wiki/Text-Editor)
-* [Linters & Formatters](https://github.com/ArisRosbach/blokTech/wiki/Linters-&-Formatters)
-* [Build Tools](https://github.com/ArisRosbach/blokTech/wiki/Build-Tools)
+* [README & LICENSE](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Readme-&-License)
+* [Git strategy & Version control](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Git-strategy---version-control)
+* [API's](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Text Editor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Text-editor)
+* [Linters & Formatters](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Linters-&-Formatters)
+* [Build Tools](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Build-Tools)
+* [Command line](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Command-Line)
 
 ## Serverside
-* [Templating engine](https://github.com/ArisRosbach/blokTech/wiki/Templating-engine)
+* [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
