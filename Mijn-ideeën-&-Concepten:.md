@@ -7,7 +7,9 @@
 2. New friends -> het maken van nieuwe vrienden, het is al veelte moeilijk in deze corona tijd. Geen kans om echt nieuwe mensen te leren kennen, daarom new friends zo kan je online en offline iemand vinden waar jij je hart kan luchten of mee kan afspreken
 
 3. Boba soulmate -> Het vinden van je bubbletea soulmate, je hoeft niet meer alleen maar met iemand gezellig bubble tea halen
-Mijn keus Ik heb gekozen voor het foodbuddy concept, omdat ik zelf vaak de struggle heb dat ik zin heb in sushi of boba en ik me vrienden vraag maar dan niet kunnen of geen geld hebben. dan eindig ik vaak alleen of met me moeder >.< Ik hoop door dit concept mijn eigen probleem te verhelpen maar ook die van anderen. Hierdoor vul je je maag en kan je toch nog nieuwe mensen leren kennen. plus jongeren gaan ook vaker naar een restaurant of bar voor sociaal doel einde.
+
+**Mijn keus** <br>
+Ik heb gekozen voor het foodbuddy concept, omdat ik zelf vaak de struggle heb dat ik zin heb in sushi of boba en ik me vrienden vraag maar dan niet kunnen of geen geld hebben. dan eindig ik vaak alleen of met me moeder >.< Ik hoop door dit concept mijn eigen probleem te verhelpen maar ook die van anderen. Hierdoor vul je je maag en kan je toch nog nieuwe mensen leren kennen. plus jongeren gaan ook vaker naar een restaurant of bar voor sociaal doel einde.
 
 ***
 
