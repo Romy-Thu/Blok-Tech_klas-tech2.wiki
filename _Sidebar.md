@@ -1,5 +1,5 @@
 ## Concept
-* [Debrief](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Concept#debriefing)
+* [Debrief](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Debrief)
 * [Ideeën en Concepten](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Mijn-idee%C3%ABn-&-Concepten)
 * [Job Stories & Requirement list](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Job-&-Requirments)
 * [Feature & Onderzoek](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Feature-&-Onderzoek)
