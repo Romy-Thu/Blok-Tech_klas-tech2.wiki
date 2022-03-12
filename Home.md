@@ -1,5 +1,6 @@
 # Welkom bij mijn blokTech wiki!
-Door: Romy-thu Zwijnenburg(500859293)
+Door: Romy-thu Zwijnenburg
+Student nummer (500859293)
 ***
 
 # Wat ga je hier vinden
