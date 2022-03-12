@@ -4,7 +4,6 @@
 * [Job Stories & Requirement list](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Job-&-Requirments)
 * [Feature & Onderzoek](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Feature-&-Onderzoek)
 * [Wireframes](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Wireframes)
-* [Design & Styling]()
 
 ## Configuration
 * [README & LICENSE](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Readme-&-License)
