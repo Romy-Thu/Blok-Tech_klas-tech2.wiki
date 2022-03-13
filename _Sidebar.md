@@ -12,7 +12,7 @@
 * [Text Editor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Text-editor)
 * [Linters & Formatters](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Linters-&-Formatters)
 * [Build Tools](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Build-Tools)
-* [Command line](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Command-Line)
+* [Deployment](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Deployment)
 
 ## Serverside
 * [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
