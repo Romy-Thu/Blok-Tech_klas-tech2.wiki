@@ -16,4 +16,4 @@
 
 ## Serverside
 * [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
-* [Database structure] (https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Database-Structure)
+* [Database structure](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Database-Structure)
