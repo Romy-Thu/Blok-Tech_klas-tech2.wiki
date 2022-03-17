@@ -22,7 +22,7 @@
 
 ## Client-side
 * [API's](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
-* [Progressive Enhancement](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Progressive Enhancement](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Progressive-Enhancement)
 * [Javascript concepts](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
 
 ## Meta
