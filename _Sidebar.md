@@ -13,6 +13,8 @@
 * [Linters & Formatters](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Linters-&-Formatters)
 * [Build Tools](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Build-Tools)
 * [Deployment](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Deployment)
+* [CLI](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/CLI)
+
 
 ## Serverside
 * [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
