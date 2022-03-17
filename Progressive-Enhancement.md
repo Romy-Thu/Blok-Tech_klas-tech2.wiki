@@ -8,7 +8,6 @@ Soms ondersteunen browsers niet altijd alles wat je maar maakt en ontwerpt. Door
 Een voorbeeld is een roltrap. Wanneer die werkt is het ideaal, je hoeft niet meer te bewegen om naar boven te komen. Maar wanneer de roltrap niet meer werkt is die nog steeds functioneel. Het is dan gewoon een stilstaande trap. 
 
 Met dit als idee in je achterhoofd moet dus ook gaan designen. Een voorbeeld hiervan is webfonts. Je kan zelf 1 importeren met google font bijvoorbeeld. Maar als die niet wordt ondersteund heb je als het goed is een back up die je in je css hebt gezet. Zodat je toch nog een font hebt die je woorden displayed
-<img width="874" alt="Screenshot 2022-03-18 at 00 04 14" src="https://user-images.githubusercontent.com/94401597/158908195-9af80507-46d8-43b6-87e6-7ad9c6ce909c.png">
 
 
 Hier wil ik me binnen mijn applicatie op gaan richten. Wanneer een gebruiker een formulier niet invult maar wel wilt versturen wil ik dit tegenhouden tot er wel iets is ingevuld of aangeklikt.
