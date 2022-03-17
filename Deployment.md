@@ -13,14 +13,14 @@ Heroku is verwijst naar een cloudhostingplatform als een service. Ontwikkelaars 
 In de onderstaande tabel heb ik de voor mij belangrijkste positieve punten van Heroku en DigitalOcean benoemd: <br>
 **Heroku**
 > * Eenvoudige en snelle app-implementatie
-* > Ondersteuning voor meerdere moderne programmeertalen waaronder JavaScrip & node
+> * Ondersteuning voor meerdere moderne programmeertalen waaronder JavaScrip & node
 > * Ontwikkelaars kunnen hun focus verleggen van infrastructuur naar het coderen van de applicatie	
 > * Biedt geen optie om een virtual private server te creëren	
 
 **DigitalOcean**
 * > Maak een back-up en bewaak je servers met cloudfirewalls
 * > De gebruikersinterface is zowel eenvoudig en ziet er goed uit
-> * Ontwikkelaars moeten zowel bezig zijn met het maken van een applicatie als heb beheren van de backend
+* > Ontwikkelaars moeten zowel bezig zijn met het maken van een applicatie als heb beheren van de backend
 * > Support ook meerdere moderne Open Source Languages zoals Node.js
 * > De prestaties zijn beter dan die van de meeste cloudhosting bedrijven die er zijn.
 
