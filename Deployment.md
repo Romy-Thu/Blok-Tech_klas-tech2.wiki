@@ -27,3 +27,6 @@ In de onderstaande tabel heb ik de voor mij belangrijkste positieve punten van H
 
 Beide hostingplatformen hebben veel voordelen.
 Toch gaat mijn voorkeur naar Heroku. omdat dit makkelijker ingebruik is dan DO. En als ik kijk naar mijn mede studenten dan hebben zij dat ookgekozen. dus als je  vast loopt dan kan je elkaar helpen.
+
+https://www.digitalocean.com/
+https://www.heroku.com/what
