@@ -14,6 +14,9 @@
 * [Build Tools](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Build-Tools)
 * [Deployment](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Deployment)
 * [CLI](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/CLI)
+* [Coding Standards](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Coding-Standards)
+* [Refactor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Coding-Standards)
+
 
 
 ## Serverside
