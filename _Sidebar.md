@@ -8,7 +8,6 @@
 ## Configuration
 * [README & LICENSE](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Readme-&-License)
 * [Git strategy & Version control](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Git-strategy---version-control)
-* [API's](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
 * [Text Editor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Text-editor)
 * [Linters & Formatters](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Linters-&-Formatters)
 * [Build Tools](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Build-Tools)
@@ -17,8 +16,15 @@
 * [Coding Standards](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Coding-Standards)
 * [Refactor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Refactor)
 
-
-
 ## Serverside
 * [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
 * [Database structure](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Database-Structure)
+
+## Client-side
+* [API's](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Progressive Enhancement](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Javascript concepts](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+
+## Meta
+* [Progress](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Resources](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
