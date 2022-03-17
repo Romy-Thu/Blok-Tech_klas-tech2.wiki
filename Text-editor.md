@@ -6,7 +6,7 @@ Ik maak gebruik van Visual Studio Code, omdat ik hier mee bekekend ben en het wo
 <img src="https://user-images.githubusercontent.com/94401597/158901481-92e55bb0-4a2a-473a-afb1-c99a59ce155a.png" width="100" height="100"> <br>
 https://code.visualstudio.com/
 
-**Tools en extenties**
+**Tools en extenties** <br>
 Daarnaast heb ik rondgekeken in de settings van VSCode. Maar echte aanpassingen heb ik niet gedaan. Ik ben tevreden met de defaultsettings. Ik heb nog geprobeerd te werken met AutoSave aan. 
 
 Al vanaf het begin maak ik al wel gebruik van de extention prettier. Wat deze extentie doet is dat het wanneer je (MAC-IOS) “shift+option+f” intikt je code automatisch netjes wordt gemaakt. Denk hierbij vooral aan inspringingen. Het handige aan deze extentie is dat dit niet alleen voor HTML, maar ook voor CSS en JavaScript werkt.
