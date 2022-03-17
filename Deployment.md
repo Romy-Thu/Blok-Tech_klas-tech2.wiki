@@ -14,10 +14,16 @@ In de onderstaande tabel heb ik de voor mij belangrijkste positieve punten van H
 **Heroku**
 > * Eenvoudige en snelle app-implementatie
 * > Ondersteuning voor meerdere moderne programmeertalen waaronder JavaScrip & node
+> * Ontwikkelaars kunnen hun focus verleggen van infrastructuur naar het coderen van de applicatie	
+> * Biedt geen optie om een virtual private server te creëren	
 
 **DigitalOcean**
 * > Maak een back-up en bewaak je servers met cloudfirewalls
 * > De gebruikersinterface is zowel eenvoudig en ziet er goed uit
+> * Ontwikkelaars moeten zowel bezig zijn met het maken van een applicatie als heb beheren van de backend
+* > Support ook meerdere moderne Open Source Languages zoals Node.js
+* > De prestaties zijn beter dan die van de meeste cloudhosting bedrijven die er zijn.
+
 
 Beide hostingplatformen hebben veel voordelen.
 Toch gaat mijn voorkeur naar Heroku. omdat dit makkelijker ingebruik is dan DO. En als ik kijk naar mijn mede studenten dan hebben zij dat ookgekozen. dus als je  vast loopt dan kan je elkaar helpen.
