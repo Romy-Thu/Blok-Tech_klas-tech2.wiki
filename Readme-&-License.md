@@ -6,11 +6,11 @@ Voor me README heb ik echt gekeken naar wat anderen hadden, omdat ik in het begi
 
 **Maar wat staat er dan allemaal in een README?**
 
-> Vaak een introductie over het project zelf. Wat is het en wat doet het. Soms vind je er wat afbeeldingen zodat een gebruiker al kan zien hoe het eruit ziet.
-> Ook zie je vaak wat er gebruikt is om de applicatie te maken. Denk hierbij aan het benoemen van HTML, CSS en Node.js
-> Wat heel belangrijk is een installatie guide. Wat moet je als lezer doen als je het project zelf wilt gebruiken? Zet in een aantal stappen duidelijk neer wat een gebruiker moet doen om het project te clonen, installeren en starten.
-> In veel voorbeelden zie je ook contactgegevens, dus wie is de ontwikkelaar van het project en hoe kun je die bereiken.
-> En wat ook heel belangrijk is om te benoemen welke License er voor het project wordt gebruikt.
+* Vaak een introductie over het project zelf. Wat is het en wat doet het. Soms vind je er wat afbeeldingen zodat een gebruiker al kan zien hoe het eruit ziet.
+* Ook zie je vaak wat er gebruikt is om de applicatie te maken. Denk hierbij aan het benoemen van HTML, CSS en Node.js
+* Wat heel belangrijk is een installatie guide. Wat moet je als lezer doen als je het project zelf wilt gebruiken? Zet in een aantal stappen duidelijk neer wat een gebruiker moet doen om het project te clonen, installeren en starten.
+* In veel voorbeelden zie je ook contactgegevens, dus wie is de ontwikkelaar van het project en hoe kun je die bereiken.
+* En wat ook heel belangrijk is om te benoemen welke License er voor het project wordt gebruikt.
 
 **License**
 Openbare repositories op GitHub worden vaak gebruikt om software te delen. Om je repo echt open source te maken moet je een _licentie_ hebben. Dit is zodat anderen de software vrij kunnen gebruiken & wijzigen.
