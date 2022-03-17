@@ -12,7 +12,7 @@ Ik wil dat mijn git strategy vooral eenvoudig te gebruiken is. Hierbij wil ik du
 
 Bij deze voorbeelden zie je goed wat er gedaan is, en kan ik dus goed mijn versie beheer bijhouden. ik zal mijn bericht ook kort en krachtig houden, zodat je wel ziet/leest wat er is veranderd, zonder dat er een heel lap tekst bij is. Daarnaast wil ik het voor mezelf simpel houden.  De issues gebruik ik vooral voor registratie voor huiswerk en het krijgen van feedback. Ik ga proberen, omdat aan te houden
 
-**Branches en Issues:**
+**Branches en Issues:** <br>
 Het voordeel van branches gebruiken is dat je wijzigingen kunt maken zonder dat dit de gehele repository beïnvloed. Wanneer alles naar behoren werkt kun je de branch weer samenvoegen met de main.
 Issues zorgen ervoor dat je je werk goed kunt blijven volgen. Het is eigenlijk een soort lijst met allerlei problemen die je ondervind of een lijst met wat je nog wilt maken. Vaak is het handige hieraan dat een buitenstaander of een teamlid goed kan zien waar er nog problemen zijn. Zo kan diegene verder gaan met die issue en daar vervolgens op reageren.
 
