@@ -26,5 +26,5 @@
 * [Javascript concepts](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
 
 ## Meta
-* [Progress](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
+* [Progress](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Progress)
 * [Resources](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/API)
