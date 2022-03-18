@@ -37,7 +37,6 @@ Eindpunten
 | Routes  | Beschrijving |
 | ------------- | ------------- |
 | GE/api | Willekeurig gerecht uit willekeurige categorie. |
-| Content Cell  | Content Cell  |
 
 Voorbeeld aanvraag-
 
