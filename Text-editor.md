@@ -1,10 +1,33 @@
 **Opdracht:** <br>
 Er is veel keuze tussen verschillende text editors. Waarom heb jij gekozen voor degene die je nu hebt gebruikt? Daarnaast zijn er talloze tools en extensies beschikbaar die je helpen betere code te schrijven. Onderzoek de wereld van ontwikkelingstools. Beschrijf waarom jij ze nuttig vind om te gebruiken tijdens je eigen werk, of waarom niet.
 
-Ik maak gebruik van Visual Studio Code, omdat ik hier mee bekekend ben en het wordt aangeraden op school. ook qua extensions werkt vsc heel goed en makkelijk. installeren en het gebruiken ervan.De editor heeft veel kant-en-klare functionaliteiten zoals auto-complete en Git-integratie. VSC is gericht op JavaScript-ontwikkelaars. Daarnaast is het ook erg handig in gebruik in combinatie met node.js. Aangezien er binnen dit project veel gebruik zal worden gemaakt van JavaScript en node.js is dit dus een prima editor. Het is geen zwaar programma waardoor het op heel veel besturingssystemen kan draaien.
+### Visual studio code
+VSCode is eigendom van Microsoft en is een open source code-editor.
+Hieronder benoem ik de belangrijkste voordelen van Visual Studio Code:
+
+* Het grootste voordeel is dat het gratis te gebruiken is.
+* Het is makkelijk te instaleren en te gebruiken.
+* De editor heeft veel kant-en-klare functionaliteiten zoals auto-complete en Git-integratie.
+* VSCode is gericht op JavaScript-ontwikkelaars.
+* Daarnaast is het ook erg handig in gebruik in combinatie met node.js. Aangezien er binnen dit project veel gebruik zal worden gemaakt van JavaScript en node.js is dit dus een prima editor.
+* Het is geen zwaar programma waardoor het op heel veel besturingssystemen kan draaien.
 
 <img src="https://user-images.githubusercontent.com/94401597/158901481-92e55bb0-4a2a-473a-afb1-c99a59ce155a.png" width="100" height="100"> <br>
 https://code.visualstudio.com/
+
+### Atom
+Atom is een andere gratis en net als VSCode een open source code-editor. Atom is oorspronkelijk ontwikkeld door GitHub maar is nu net als VSCode van Windows.
+Hieronder vind je de belangrijkste voordelen van Atom
+
+* Het is net als VSCode gratis te gebruiken.
+* Atom heeft een ingebouwde Git en volledige GitHub-integratie, wat niet gek is aangezien het door GitHub is ontwikkeld.
+* De plug-ins zijn makkelijk te vinden, installeren en upgraden
+* Als je voorkeur hebt voor een kale editor is Atom de beste keuze in vergelijking met VSCode
+
+## Mijn keuze
+Zelf maak ik al langere tijd gebruik van Visual Studio Code. Om heel eerlijk te zijn in eerste instantie omdat dit werd aangeraden op school. Maar na dat ik er wat dieper in ben gaan duiken ben ik erg tevreden met deze tekst editor. Voor mij is een van de grootste voordelen ook dat haast iedereen binnen mijn opleiding met VSCode aan het werk is. Dus wanneer ik hulp nodig heb met mijn tekst editor kan ik bij veel mensen terecht.
+
+Daarnaast lijkt het erop dat Atom iets kaler is dan Visual Studio Code, wat voor mij iets minder aantrekkelijk is. Dit is fijn als je je editor helemaal zelf wilt inrichten maar daar heb ik geen behoefte aan. Ik wil een makkelijk te gebruiken editor.
 
 **Tools en extenties** <br>
 Daarnaast heb ik rondgekeken in de settings van VSCode. Maar echte aanpassingen heb ik niet gedaan. Ik ben tevreden met de defaultsettings. Ik heb nog geprobeerd te werken met AutoSave aan. 
