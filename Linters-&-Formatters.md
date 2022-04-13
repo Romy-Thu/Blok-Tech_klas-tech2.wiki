@@ -3,6 +3,7 @@
 Er zijn talloze tools beschikbaar die je helpen bij het ‘opschonen’ van je code, zoals linters. beautifiers, en (type-)checkers. Grofweg worden ze onderverdeeld in twee categorieën: linters en formatters.
 Onderzoek wat ze doen en welke jij gaat installeren.
 
+#linter
 Een linter is een tool die je helpt consistent, betere code te schrijven. Een linter analyseert je code en vindt bijvoorbeeld verouderde code, memory leaks of syntax fouten. In mijn project gebruik ik ook een linter; ESLint.
 
 ![eslint](https://user-images.githubusercontent.com/94401597/163180911-94e83e8c-e349-4707-bc82-d24c6883a3f9.png)
