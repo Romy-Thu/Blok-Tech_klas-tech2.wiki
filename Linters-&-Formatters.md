@@ -3,13 +3,45 @@
 Er zijn talloze tools beschikbaar die je helpen bij het ‘opschonen’ van je code, zoals linters. beautifiers, en (type-)checkers. Grofweg worden ze onderverdeeld in twee categorieën: linters en formatters.
 Onderzoek wat ze doen en welke jij gaat installeren.
 
-Linters In het kort is een linters een tool om je te helpen je code te verbeteren. Dit kan voor verschillende code, maar de meeste worden gebruikt voor JavaScript.
-Wanneer je JavaScript schrijft in VSCode zijn er verschillende manieren om te zorgen dat je code syntactically correct is en overeenstemt met de huidige best practices. Met een linter kun je je code controlleren op syntax errors, het zal je fouten markeren waardoor je deze snel kunt vinden en oplossen. Een veelgebruikte linter is ESlint. Deze kan je code zowel opmaken als analyseren om suggesties voor verbetering te doen. Het is ook configureerbaar. Dit betekent dat je kunt aanpassen hoe uw code wordt geëvalueerd.
+Een linter is een tool die je helpt consistent, betere code te schrijven. Een linter analyseert je code en vindt bijvoorbeeld verouderde code, memory leaks of syntax fouten. In mijn project gebruik ik ook een linter; ESLint.
 
-https://eslint.org/docs/user-guide/getting-started
+Voordat ik ESLint als mijn linter heb gekozen, heb ik onderzoek gedaan naar verschillende populaire Javascript linters. De linters die ik onderzocht heb zijn ESLint, JSLint en JSHint. Hieronder in het kort mijn bevindingen:
 
-**Formatters** <br>
+|    |ESlint     | JSlint    | JSHint    |
+| ------------- | ------------- | -------- | -------- |
+| Documentatie         | Goed        | Slect  | Goed  |
+| Configureerbaar      | Ja         | Toronto  | NewYork  |
+| Custom rules      | Ja        | Toronto  | NewYork  |
+| Uitbreng datum      | 2013       | 2002  | 2011  |
+| Configuratie nodig?      | Ja        | Nee | Nee |
+
+![eslint](https://user-images.githubusercontent.com/94401597/163180911-94e83e8c-e349-4707-bc82-d24c6883a3f9.png)
+### ESLint
+ESLint is in **juni 2013** uitgebracht door Nicholas C. Zakas. De reden dat ik ESLint boven andere js linters heb gekozen is vooral de configureerbaarheid _(Dit betekent dat je kunt aanpassen hoe uw code wordt geëvalueerd)_. Dit doe je in een .eslintrc.js bestand. De reden dat ik het configureren van linter regels belangrijk vind, is dat ik het fijn vindt om code op mijn eigen manier vorm te geven. Zo gebruik ik bijvoorbeeld dubbele quotes (") in plaats van enkele quotes ('). Al deze voorkeuren en meer zijn in te stellen in ESLint waardoor mijn voorkeur naar deze linter uitgaat. <br>
+<img width="252" alt="Screenshot 2022-04-13 at 14 42 57" src="https://user-images.githubusercontent.com/94401597/163182390-0770c218-d1ad-4cee-8cd9-41d713d4f94f.png">
+
+![jslint](https://user-images.githubusercontent.com/94401597/163182740-1aa59551-2000-437f-8c64-a8a16d51eda0.png)
+### JSLint
+JSLint is (arguably) de eerste Javascript linter. JSLint is in tegenstelling tot ESLint een linter die out of the box gebruikt kan worden zonder config of instellingen. Dat er geen config is, is meteen naar mijn mening ook het grootste nadeel van JSLint. Hierdoor kan je niet de instellingen aanpassen. De regels die worden toegepast zijn dus de regels die JSLint heeft gekozen. Deze regels zijn vaak de "industry standard". JSLint kan dus een goede linter zijn als je een linter zoekt zonder teveel toeters en bellen, ik vind het echter fijner om zelf nog het een en het ander in te kunnen stellen.
+
+![jshint](https://user-images.githubusercontent.com/94401597/163182787-b4b11740-8e6a-4004-9596-a6cc4cf88e72.png)
+### JSHint
+JSHint is een relatief nieuwere linter (net als ESLint) gereleased in februari 2011. Deze linter wordt net als de twee andere genoemde nog steeds actief onderhouden. Wat ik het beste aan deze linter vind is de documentatie/community. De documentatie over rules vond ik iets duidelijker dan die van ESLint. Wat ESLint daarentegen beter doet naar mijn mening, zijn de voorbeelden bij de rules. In de ESLint documentatie worden voorbeelden gegeven welke code met welke rules wel of niet een error zou geven.
+
+### Conclusie
+In conclusie, de linter die je kiest hangt veel af van je persoonlijke voorkeur. Als je graag de community standard aanhoudt, kies dan JSLint. Dan hoef je je ook niet bezig te houden met instellingen en config. Als je wel graag zelf wat regels wil kunnen aanpassen, kies dan de linter die je het meest aanspreekt. You can't go wrong met ESLint of JSHint, daarnaast zijn er nog talloze andere linters als deze twee je toch niet het beste lijken.
+
+
+## Formatters
 Een formatter zorgt ervoor dat je code er automatisch mooi uit komt te zien. Ik heb in mijn wiki pagina Text Editor heb ik al eerder benoemd dat ik de extention Beautify heb geïnstalleerd. Dit is een voorbeeld van een formatter. Wanneer ik “Shift + option + F” intik wordt mijn code automatisch netjes gemaakt. Denk hierbij vooral aan inspringingen.
+
+Zonder formatter:
+<img width="951" alt="Screenshot 2022-04-13 at 14 46 43" src="https://user-images.githubusercontent.com/94401597/163183150-e75e9967-0730-42d0-9504-e78454e67ff8.png">
+
+Met formatter:
+<img width="875" alt="Screenshot 2022-04-13 at 14 47 03" src="https://user-images.githubusercontent.com/94401597/163183221-8f51d92b-c5ff-4574-baa8-3df5739fbe43.png">
+
+
 
 Door een formatter te gebruiken zorg je ervoor dat je code overdraagbaar wordt. Anderen kunnen je code gemakkelijker begrijpen wanneer deze is gemaakt volgens bepaalde code regels. Maar niet alleen het begrijpen wordt er makkelijker van, zo kunnen andere ontwikkelaars ook verder met jouw code werken. Vooral handig wanneer je in een team samenwerkt aan 1 applicatie.
 
@@ -18,3 +50,10 @@ Wel heb ik nog gekeken naar beautify, maar ik houd het op prettier.
 
 https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
 https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+
+## Bronnen
+### Linters
+https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/
+https://eslint.org/
+https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code
+https://eslint.org/docs/user-guide/getting-started
