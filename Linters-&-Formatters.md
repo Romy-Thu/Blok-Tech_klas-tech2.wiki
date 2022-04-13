@@ -41,12 +41,11 @@ Zonder formatter:
 Met formatter:
 <img width="875" alt="Screenshot 2022-04-13 at 14 47 03" src="https://user-images.githubusercontent.com/94401597/163183221-8f51d92b-c5ff-4574-baa8-3df5739fbe43.png">
 
-
-
 Door een formatter te gebruiken zorg je ervoor dat je code overdraagbaar wordt. Anderen kunnen je code gemakkelijker begrijpen wanneer deze is gemaakt volgens bepaalde code regels. Maar niet alleen het begrijpen wordt er makkelijker van, zo kunnen andere ontwikkelaars ook verder met jouw code werken. Vooral handig wanneer je in een team samenwerkt aan 1 applicatie.
 
-Ik gebruik prettier dus al. Er is een reden waarom prettier deze format aanhoud, dat betekend dat het werkt en dus duidelijk is.
-Wel heb ik nog gekeken naar beautify, maar ik houd het op prettier.
+De regels die formatters aanhouden zijn vaak de industry standard. Omdat niet iedereen die standaard gebruikt, zijn er ook formatters die custom rules toestaan. Een voorbeeld van zo'n formatter is Beautify. Beautify is een formatter die te downloaden is als extensions in vscode. In eerste instantie was de custom rules mogelijkheid van beautify een groott aantrekpunt voor mij. Na het gebruiken van de extension met de default settings kwam ik er echter achter dat ik de default settings wel goed vond.
+
+Een formatter die ik eerder gebruikt had is prettier. Ook dit is een extension die te downloaden is in vscode. De reden dat ik deze formatter niet meer gebruik is omdat deze formatter botste met mijn linter. Omdat prettier niet instelbaar is zoals beautify, kon ik niks doen aan dit probleem. Hierdoor ben ik overgestapt op beautify.
 
 https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify
 https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
