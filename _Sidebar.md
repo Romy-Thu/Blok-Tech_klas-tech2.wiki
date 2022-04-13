@@ -15,6 +15,8 @@
 * [CLI](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/CLI)
 * [Coding Standards](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Coding-Standards)
 * [Refactor](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Refactor)
+* [Packages](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Packages)
+
 
 ## Serverside
 * [Templating engine](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Templating-engine)
