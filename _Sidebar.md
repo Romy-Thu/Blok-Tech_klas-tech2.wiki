@@ -31,4 +31,4 @@
 
 ## Meta
 * [Progress](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Progress)
-* [Resources](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Resources
+* [Resources](https://github.com/Romy-Thu/Blok-Tech_klas-tech2/wiki/Resources)
