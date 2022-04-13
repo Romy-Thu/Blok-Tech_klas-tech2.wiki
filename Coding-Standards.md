@@ -12,9 +12,14 @@ De voordelen van coding standards zijn dan ook:
 * Verlaagt de ontwikkelingskosten binnen een bedrijf
 
 ## Mijn coding standards
-### html comments
+### html/hbs comments
 Zelf zie je in de code van deze repository vaak veel comments terug.
 In de HTML zal ik benoemen wanneer ik gebruik maak van een sectie en aangeven de hoeveelste dit is. Dit is makkelijk overzicht houden als je bezig bent met het stijlen in de CSS.
+```
+{{! required als je nog geen radio button hebt aangeklikt, krijg je een malding (zonder javascript) }}
+```
+
+
 
 ### css comments
 
