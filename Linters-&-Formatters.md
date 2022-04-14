@@ -6,21 +6,50 @@ Onderzoek wat ze doen en welke jij gaat installeren.
 #linter
 Een linter is een tool die je helpt consistent, betere code te schrijven. Een linter analyseert je code en vindt bijvoorbeeld verouderde code, memory leaks of syntax fouten. In mijn project gebruik ik ook een linter; ESLint.
 
+
 ![eslint](https://user-images.githubusercontent.com/94401597/163180911-94e83e8c-e349-4707-bc82-d24c6883a3f9.png)
 ### ESLint
-ESLint is in **juni 2013** uitgebracht door Nicholas C. Zakas. De reden dat ik ESLint boven andere js linters heb gekozen is vooral de configureerbaarheid _(Dit betekent dat je kunt aanpassen hoe uw code wordt geëvalueerd)_. Dit doe je in een .eslintrc.js bestand. De reden dat ik het configureren van linter regels belangrijk vind, is dat ik het fijn vindt om code op mijn eigen manier vorm te geven. Zo gebruik ik bijvoorbeeld dubbele quotes (") in plaats van enkele quotes ('). Al deze voorkeuren en meer zijn in te stellen in ESLint waardoor mijn voorkeur naar deze linter uitgaat. <br>
-<img width="252" alt="Screenshot 2022-04-13 at 14 42 57" src="https://user-images.githubusercontent.com/94401597/163182390-0770c218-d1ad-4cee-8cd9-41d713d4f94f.png">
 
-![jslint](https://user-images.githubusercontent.com/94401597/163182740-1aa59551-2000-437f-8c64-a8a16d51eda0.png)
+ESLint analyseert uw code statisch om snel problemen te vinden. ESLint is ingebouwd in de meeste teksteditors en u kunt ESLint gebruiken als onderdeel van uw continue integratiepijplijn.
+
+**Pro's**
+* Goede ES6-ondersteuning
+* Zeer flexibele regelset
+* Waarschuwingen en foutmeldingen wissen
+* Functionaliteit kan worden uitgebreid met een breed scala aan plug-ins
+
+**nadelen**
+* Vereist enige configuratie voor gebruik
+* De documentatie kan een schot in de roos zijn
+
+![68747470733a2f2f7777772e72657a6f75727a652e636f6d2f727a2d73746f726167652f323032302f30392f4a534c696e742d446576656c6f7065722d546f6f6c2d4a6176615363726970742d5265736f75726365732d436f64652d506c617967726f756e642e6a7067](https://user-images.githubusercontent.com/94401597/163378575-be3aaf38-dd91-4f39-b492-224b4a418882.jpeg)
+
 ### JSLint
-JSLint is (arguably) de eerste Javascript linter. JSLint is in tegenstelling tot ESLint een linter die out of the box gebruikt kan worden zonder config of instellingen. Dat er geen config is, is meteen naar mijn mening ook het grootste nadeel van JSLint. Hierdoor kan je niet de instellingen aanpassen. De regels die worden toegepast zijn dus de regels die JSLint heeft gekozen. Deze regels zijn vaak de "industry standard". JSLint kan dus een goede linter zijn als je een linter zoekt zonder teveel toeters en bellen, ik vind het echter fijner om zelf nog het een en het ander in te kunnen stellen.
+Het is een statische code-analysetool die wordt gebruikt bij softwareontwikkeling om te controleren of de JavaScript-broncode voldoet aan de codeerregels. Het wordt voornamelijk geleverd als een browsergebaseerde webtoepassing die toegankelijk is via hun domein, maar er zijn ook aanpassingen aan de opdrachtregel.
+
+**Pro's**
+* Dwingt een zeer hoge standaard af
+* Geen installatie vereist
+
+**nadelen**
+* Zeer eigenwijs
+* Moeilijk om te weten welke regel welke fout veroorzaakt
 
 ![jshint-logo](https://user-images.githubusercontent.com/94401597/163269969-7e0ae95a-619d-4148-94d1-1db6e8605194.jpeg)
 ### JSHint
-JSHint is een relatief nieuwere linter (net als ESLint) gereleased in februari 2011. Deze linter wordt net als de twee andere genoemde nog steeds actief onderhouden. Wat ik het beste aan deze linter vind is de documentatie/community. De documentatie over rules vond ik iets duidelijker dan die van ESLint. Wat ESLint daarentegen beter doet naar mijn mening, zijn de voorbeelden bij de rules. In de ESLint documentatie worden voorbeelden gegeven welke code met welke rules wel of niet een error zou geven.
+JSHint is een community-gestuurde tool die fouten en potentiële problemen in JavaScript-code detecteert. Omdat JSHint zo flexibel is, kun je het eenvoudig aanpassen in de omgeving waarin je verwacht dat je code wordt uitgevoerd. JSHint is openbaar beschikbaar en zal altijd zo blijven.
+
+**Pro's**
+* Aanpasbare regelset
+* Wordt geleverd met ondersteuning voor veel bibliotheken
+* Basis ES6-ondersteuning
+
+**nadelen**
+* Geen manier om ESnext te ondersteunen
+* Moeilijk om te weten welke regel een fout veroorzaakt
 
 ### Conclusie
-In conclusie, de linter die je kiest hangt veel af van je persoonlijke voorkeur. Als je graag de community standard aanhoudt, kies dan JSLint. Dan hoef je je ook niet bezig te houden met instellingen en config. Als je wel graag zelf wat regels wil kunnen aanpassen, kies dan de linter die je het meest aanspreekt. You can't go wrong met ESLint of JSHint, daarnaast zijn er nog talloze andere linters als deze twee je toch niet het beste lijken.
+Ik heb nog nooit van een linter gehoord of ermee gewerkt, dus dit is nieuw voor mij, maar na enig onderzoek besloot ik voor ESLint te kiezen omdat overal waar ik las over linters ESLint naar voren kwam en mensen er positief over waren. Een reden om voor ESlint te kiezen was ook omdat de meeste van mijn medestudenten er ook mee werken, dus als ik ergens mee zit kan ik ze om hulp vragen.
 
 ### In het kort over de linters
 
@@ -36,10 +65,10 @@ In conclusie, de linter die je kiest hangt veel af van je persoonlijke voorkeur.
 ## Formatters
 Een formatter zorgt ervoor dat je code er automatisch mooi uit komt te zien. Ik heb in mijn wiki pagina Text Editor heb ik al eerder benoemd dat ik de extention Beautify heb geïnstalleerd. Dit is een voorbeeld van een formatter. Wanneer ik “Shift + option + F” intik wordt mijn code automatisch netjes gemaakt. Denk hierbij vooral aan inspringingen.
 
-Zonder formatter:
+Zonder formatter:<br>
 <img width="951" alt="Screenshot 2022-04-13 at 14 46 43" src="https://user-images.githubusercontent.com/94401597/163183150-e75e9967-0730-42d0-9504-e78454e67ff8.png">
 
-Met formatter:
+Met formatter:<br>
 <img width="875" alt="Screenshot 2022-04-13 at 14 47 03" src="https://user-images.githubusercontent.com/94401597/163183221-8f51d92b-c5ff-4574-baa8-3df5739fbe43.png">
 
 Door een formatter te gebruiken zorg je ervoor dat je code overdraagbaar wordt. Anderen kunnen je code gemakkelijker begrijpen wanneer deze is gemaakt volgens bepaalde code regels. Maar niet alleen het begrijpen wordt er makkelijker van, zo kunnen andere ontwikkelaars ook verder met jouw code werken. Vooral handig wanneer je in een team samenwerkt aan 1 applicatie.
